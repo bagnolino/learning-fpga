@@ -1,0 +1,34 @@
+# =========================
+# File di Sistema macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# File Generati dall'FPGA Toolchain
+# =========================
+# Cartella di build (Lushay di default mette i binari qui)
+build/
+
+# File temporanei di Sintesi e Place & Route
+*.json
+*.log
+
+# Bitstream finale (il file che viene flashato sulla scheda)
+*.fs
+
+# =========================
+# File di Simulazione (per il futuro)
+# =========================
+# File delle forme d'onda (Waveforms)
+*.vcd
+# Binari compilati per le simulazioni (Icarus Verilog ecc.)
+*.vvp
+*.out
+
+# =========================
+# Gowin IDE Ufficiale (Piano B)
+# =========================
+# Se un domani aprirai la cartella con l'IDE ufficiale, lui creerà questa cartella
+impl/
