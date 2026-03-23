@@ -24,11 +24,14 @@ module top (
     // 2. ISTANZIAZIONE ESERCIZIO
 
     // Es1
-    Switches_To_LEDs test(
+    Demux_Lfsr test(
+        .i_Clk (clk),
         .i_Switch_1 (s1),
         .i_Switch_2 (s2),
-        .o_Led_1 (res[0]),
-        .o_Led_2 (res[1])
+        .o_Led_0 (res[0]),
+        .o_Led_1 (res[1]),
+        .o_Led_2 (res[2]),
+        .o_Led_3 (res[3])
     );
     /* // ESERCIZIO 02: Porta XOR (Esempio per il futuro)
     es02_xor modulo_test (
@@ -40,9 +43,9 @@ module top (
 
     // 3. GESTIONE USCITE E LED NON USATI
 
-    assign led[0] = ~res[0];
-    assign led[1] = ~res[1];
+    assign led[3:0] = ~res[3:0];
+    //assign led[1] = ~res[1];
 
-    assign led[5:2] = 4'b1111;
+    assign led[5:4] = 2'b11;
 
 endmodule
